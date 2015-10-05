@@ -8,3 +8,5 @@ My mother was my biggest inspiration and supporter. Although she only attended a
 
 That mindset has carried me throughout life on a much larger scale. Knowing that you’re going to have your ups and downs is the preparation of the mindset needed for in the journey. A Persistent mind can erases a multitude of toil because you’re equipping yourself to be challenged by any obstacle. This is how I intend to approach my journey here at the Iron Yard. The dedication of the fight often reflects the prize to be gained at the end of the journey, and anything worth having is worth fighting for.
 
+Documetntaion:
+https://www.ted.com/talks/carol_dweck_the_power_of_believing_that_you_can_improve
